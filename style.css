@@ -229,7 +229,7 @@ h3 { font-size: 1.15rem; }
 /* Equipment with printer image */
 .equip { display: grid; grid-template-columns: 340px 1fr; gap: 48px; align-items: center; }
 .equip-img { margin: 0; }
-.equip-img img { width: 100%; height: auto; }
+.equip-img img { width: 100%; height: auto; border-radius: var(--radius); box-shadow: 0 10px 30px rgba(15,23,43,.12); }
 .equip .specs { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 @media (max-width: 860px) {
   .equip { grid-template-columns: 1fr; gap: 32px; }
