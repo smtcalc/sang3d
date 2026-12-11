@@ -27,6 +27,7 @@
       <a href="#palvelut">Palvelut</a>
       <a href="#kokemus">Kokemus</a>
       <a href="#kalusto">Kalusto</a>
+      <a href="#filamentit">Filamentit</a>
       <a href="#yhteys" class="btn btn-small">Ota yhteyttä</a>
     </nav>
   </div>
@@ -133,7 +134,27 @@
     </div>
   </section>
 
-  <section id="prosessi" class="section section-tint">
+  <section id="filamentit" class="section section-tint">
+    <div class="wrap">
+      <h2>Heti saatavilla</h2>
+      <p class="section-lead">Nämä filamentit ovat tällä hetkellä varastossa ja tulostettavissa ilman toimitusaikaa.
+        Muita värejä ja materiaaleja voi tilata erikseen.</p>
+      <div class="fil-tools">
+        <input type="search" id="fil-search" placeholder="Hae materiaalia tai väriä" aria-label="Hae materiaalia tai väriä">
+        <div class="fil-chips" role="group" aria-label="Suodata materiaalin mukaan"></div>
+        <span class="fil-count" id="fil-count" aria-live="polite"></span>
+      </div>
+      <ul class="fil-grid" id="fil-grid"></ul>
+      <noscript><p>Filamenttilista vaatii JavaScriptin. Kysy saatavuutta sähköpostilla.</p></noscript>
+      <div class="fil-help">
+        <p><strong>PLA</strong> on helppo ja tarkka perusmateriaali sisäkäyttöön: koriste-esineet, prototyypit, telineet ja kotelot.
+          <strong>PETG</strong> on sitkeämpi ja kestää paremmin lämpöä, kosteutta ja iskuja – parempi valinta käyttöesineisiin ja ulos.
+          Jos et tiedä kumpi sopii, kerro käyttökohde, niin valitaan yhdessä.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="prosessi" class="section">
     <div class="wrap">
       <h2>Näin tilaus etenee</h2>
       <ol class="steps">
@@ -165,6 +186,8 @@
   </div>
 </footer>
 
+<script src="filaments.js"></script>
+<script src="main.js"></script>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

@@ -197,3 +197,31 @@ h3 { font-size: 1.15rem; }
   margin: 28px auto 0;
   max-width: 34em;
 }
+
+/* Filaments */
+.fil-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; margin-bottom: 28px; }
+#fil-search {
+  font: inherit; padding: .7em 1em; width: min(340px, 100%);
+  border: 1px solid #d5dae4; border-radius: 10px; background: #fff;
+}
+#fil-search:focus { outline: 2px solid var(--cyan); outline-offset: 1px; }
+.fil-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.fil-chips button {
+  font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer;
+  padding: .4em .95em; border-radius: 999px;
+  border: 1px solid #d5dae4; background: #fff; color: var(--navy);
+}
+.fil-chips button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+.fil-count { color: var(--muted); font-size: .9rem; }
+.fil-grid {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); column-gap: 28px;
+}
+.fil-grid li { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-top: 1px solid #e1e5ed; }
+.fil-grid strong { display: block; color: var(--navy); font-size: .95rem; }
+.fil-grid small { color: var(--muted); font-size: .88rem; }
+.swatch { flex: none; width: 40px; height: 40px; border-radius: 8px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.08); }
+.swatch-light { box-shadow: inset 0 0 0 1px #d5dae4; }
+.fil-grid .fil-empty { color: var(--muted); grid-column: 1 / -1; }
+.fil-help { margin-top: 32px; color: var(--muted); max-width: 52em; }
+.fil-help strong { color: var(--navy); }

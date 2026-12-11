@@ -1,0 +1,63 @@
+(function () {
+  var data = window.SANG3D_FILAMENTS || [];
+  var grid = document.getElementById('fil-grid');
+  if (!grid) return;
+  var search = document.getElementById('fil-search');
+  var count = document.getElementById('fil-count');
+  var chipsBox = document.querySelector('.fil-chips');
+  var active = 'Kaikki';
+
+  var materials = ['Kaikki'];
+  data.forEach(function (f) { if (materials.indexOf(f[0]) < 0) materials.push(f[0]); });
+
+  materials.forEach(function (m) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = m;
+    b.setAttribute('aria-pressed', m === active);
+    b.addEventListener('click', function () {
+      active = m;
+      chipsBox.querySelectorAll('button').forEach(function (x) {
+        x.setAttribute('aria-pressed', x.textContent === active);
+      });
+      render();
+    });
+    chipsBox.appendChild(b);
+  });
+
+  function light(hex) {
+    var n = parseInt(hex.slice(1), 16);
+    return ((n >> 16) * 299 + ((n >> 8) & 255) * 587 + (n & 255) * 114) / 1000 > 225;
+  }
+
+  function render() {
+    var q = search.value.trim().toLowerCase();
+    var shown = data.filter(function (f) {
+      if (active !== 'Kaikki' && f[0] !== active) return false;
+      return !q || (f[0] + ' ' + f[1] + ' ' + f[2]).toLowerCase().indexOf(q) >= 0;
+    });
+    grid.innerHTML = '';
+    shown.forEach(function (f) {
+      var li = document.createElement('li');
+      var sw = document.createElement('span');
+      sw.className = 'swatch' + (light(f[2]) ? ' swatch-light' : '');
+      sw.style.background = f[2];
+      var txt = document.createElement('span');
+      txt.innerHTML = '<strong></strong><small></small>';
+      txt.firstChild.textContent = 'Bambu Lab ' + f[0];
+      txt.lastChild.textContent = f[1] + ' · ' + f[2].toUpperCase();
+      li.appendChild(sw); li.appendChild(txt);
+      grid.appendChild(li);
+    });
+    if (!shown.length) {
+      var e = document.createElement('li');
+      e.className = 'fil-empty';
+      e.textContent = 'Ei osumia – kysy silti, väri voi olla tilattavissa.';
+      grid.appendChild(e);
+    }
+    count.textContent = shown.length + ' / ' + data.length + ' väriä varastossa';
+  }
+
+  search.addEventListener('input', render);
+  render();
+})();
