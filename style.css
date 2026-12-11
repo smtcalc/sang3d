@@ -225,3 +225,18 @@ h3 { font-size: 1.15rem; }
 .fil-grid .fil-empty { color: var(--muted); grid-column: 1 / -1; }
 .fil-help { margin-top: 32px; color: var(--muted); max-width: 52em; }
 .fil-help strong { color: var(--navy); }
+
+/* Equipment with printer image */
+.equip { display: grid; grid-template-columns: 340px 1fr; gap: 48px; align-items: center; }
+.equip-img { margin: 0; }
+.equip-img img { width: 100%; height: auto; }
+.equip .specs { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+@media (max-width: 860px) {
+  .equip { grid-template-columns: 1fr; gap: 32px; }
+  .equip-img { max-width: 280px; margin: 0 auto; }
+}
+@media (max-width: 520px) {
+  .equip .specs { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .equip .specs div { padding: 14px; }
+  .equip .specs dd { font-size: 1rem; }
+}
