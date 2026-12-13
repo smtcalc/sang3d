@@ -240,3 +240,13 @@ h3 { font-size: 1.15rem; }
   .equip .specs div { padding: 14px; }
   .equip .specs dd { font-size: 1rem; }
 }
+
+/* Language switcher */
+.lang-switch { display: inline-flex; border: 1px solid #d5dae4; border-radius: 999px; overflow: hidden; font-size: .85rem; }
+.nav .lang-switch a.lang-link { display: inline-block; padding: 4px 10px; color: var(--navy); text-decoration: none; font-weight: 700; }
+.nav .lang-switch a.lang-link:hover { color: var(--orange); }
+.nav .lang-switch a.lang-link[aria-current="true"] { background: var(--navy); color: #fff; }
+@media (max-width: 720px) {
+  .nav { gap: 12px; }
+  .nav .lang-switch a.lang-link { display: inline-block; }
+}

@@ -5,9 +5,14 @@
   var search = document.getElementById('fil-search');
   var count = document.getElementById('fil-count');
   var chipsBox = document.querySelector('.fil-chips');
-  var active = 'Kaikki';
+  var T = {
+    fi: { all: 'Kaikki', empty: 'Ei osumia – kysy silti, väri voi olla tilattavissa.', count: ' väriä varastossa' },
+    en: { all: 'All', empty: 'No matches – ask anyway, the colour may be available to order.', count: ' colours in stock' }
+  };
+  var t = T[(document.documentElement.lang || 'fi').slice(0, 2)] || T.fi;
+  var active = t.all;
 
-  var materials = ['Kaikki'];
+  var materials = [t.all];
   data.forEach(function (f) { if (materials.indexOf(f[0]) < 0) materials.push(f[0]); });
 
   materials.forEach(function (m) {
@@ -33,7 +38,7 @@
   function render() {
     var q = search.value.trim().toLowerCase();
     var shown = data.filter(function (f) {
-      if (active !== 'Kaikki' && f[0] !== active) return false;
+      if (active !== t.all && f[0] !== active) return false;
       return !q || (f[0] + ' ' + f[1] + ' ' + f[2]).toLowerCase().indexOf(q) >= 0;
     });
     grid.innerHTML = '';
@@ -52,10 +57,10 @@
     if (!shown.length) {
       var e = document.createElement('li');
       e.className = 'fil-empty';
-      e.textContent = 'Ei osumia – kysy silti, väri voi olla tilattavissa.';
+      e.textContent = t.empty;
       grid.appendChild(e);
     }
-    count.textContent = shown.length + ' / ' + data.length + ' väriä varastossa';
+    count.textContent = shown.length + ' / ' + data.length + t.count;
   }
 
   search.addEventListener('input', render);
