@@ -3,6 +3,9 @@
 Kevyt staattinen verkkosivu (HTML + CSS, ei build-vaihetta).
 
 - `index.html` – sivun sisältö (suomeksi)
+- `en/index.html` – englanninkielinen versio (pidä sisältö samana kuin suomenkielisessä)
+- `filaments.js` – varastossa olevat filamentit (yhteinen molemmille kielille)
+- `main.js` – filamenttilistan haku ja suodatus (tekstit FI/EN)
 - `style.css` – tyylit, brändivärit: navy `#12192c`, oranssi `#f7741a`, syaani `#08b2d6`
 - `assets/` – logot ja favicon
 - `CNAME` – GitHub Pages -domain (www.sang3d.com)
