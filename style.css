@@ -250,3 +250,15 @@ h3 { font-size: 1.15rem; }
   .nav { gap: 12px; }
   .nav .lang-switch a.lang-link { display: inline-block; }
 }
+
+/* 3D model in experience section */
+.model-fig { margin: 28px 0 0; }
+.model-3d {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 11;
+  background: radial-gradient(ellipse at 50% 40%, #2a3554 0%, #161e35 75%);
+  border: 1px solid rgba(255,255,255,.08); border-radius: 14px;
+  --poster-color: transparent;
+}
+.model-3d:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+.model-fig figcaption { margin-top: 10px; font-size: .9rem; color: #9aa4bf; }
+.model-hint { color: var(--cyan); white-space: nowrap; }

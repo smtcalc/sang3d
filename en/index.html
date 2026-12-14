@@ -18,7 +18,8 @@
   <meta name="theme-color" content="#0f172b">
   <link rel="icon" type="image/png" href="../assets/favicon.png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="../style.css?v=5">
+  <link rel="stylesheet" href="../style.css?v=6">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js"></script>
 </head>
 <body>
 
@@ -105,6 +106,14 @@
         <p>I have worked in electronics manufacturing since 1997 and know its processes inside out. That's why
           I understand what a production line really needs: jigs, fixtures, racks, covers and small tools
           that have to work the first time.</p>
+        <figure class="model-fig">
+          <model-viewer class="model-3d" src="../assets/PCB_alusta.gltf" alt="3D model of a PCB fixture plate for an AOI inspection machine"
+            camera-controls disable-zoom auto-rotate auto-rotate-delay="0" rotation-per-second="18deg"
+            interaction-prompt="none" touch-action="pan-y" camera-orbit="35deg 58deg 85%" field-of-view="28deg"
+            shadow-intensity="1" shadow-softness="0.8" exposure="1.1" loading="lazy">
+          </model-viewer>
+          <figcaption>Example: a PCB fixture plate for an AOI inspection machine. <span class="model-hint">Drag to rotate.</span></figcaption>
+        </figure>
       </div>
       <ul class="feature-list">
         <li>
@@ -200,7 +209,7 @@
 </footer>
 
 <script src="../filaments.js?v=2"></script>
-<script src="../main.js?v=3"></script>
+<script src="../main.js?v=4"></script>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

@@ -66,3 +66,20 @@
   search.addEventListener('input', render);
   render();
 })();
+
+// 3D-malli (Kokemus-osio): brändiväri ja liikkeen vähentäminen
+(function () {
+  var mv = document.querySelector('model-viewer.model-3d');
+  if (!mv) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    mv.removeAttribute('auto-rotate');
+  }
+  mv.addEventListener('load', function () {
+    // FreeCADin vienti on lähes musta – sävytetään oranssiksi, jotta muodot erottuvat tummalla taustalla
+    (mv.model ? mv.model.materials : []).forEach(function (m) {
+      m.pbrMetallicRoughness.setBaseColorFactor('#f7741a');
+      m.pbrMetallicRoughness.setMetallicFactor(0);
+      m.pbrMetallicRoughness.setRoughnessFactor(0.55);
+    });
+  });
+})();
