@@ -262,3 +262,5 @@ h3 { font-size: 1.15rem; }
 .model-3d:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
 .model-fig figcaption { margin-top: 10px; font-size: .9rem; color: #9aa4bf; }
 .model-hint { color: var(--cyan); white-space: nowrap; }
+.billing a { color: inherit; text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 3px; }
+.billing a:hover { color: var(--orange); }
