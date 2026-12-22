@@ -12,6 +12,10 @@ window.SANG3D_FILAMENTS = [
   ["PLA Basic", "Magenta", "#EC008C"],
   ["PLA Basic", "Red", "#C12E1F"],
   ["PLA Basic", "Cocoa Brown", "#6F5034"],
+  ["PLA Basic", "Bambu Green", "#00AE42"],
+  ["PLA Basic", "Orange", "#FF6A13"],
+  ["PLA Basic", "Yellow", "#F4EE2A"],
+  ["PLA Basic", "Light Grey", "#D1D3D5"],
 
   ["PLA Pure", "Pure White", "#FFFFFF"],
   ["PLA Pure", "Apricot", "#FFB673"],
