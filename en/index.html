@@ -18,7 +18,7 @@
   <meta name="theme-color" content="#0f172b">
   <link rel="icon" type="image/png" href="../assets/favicon.png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="../style.css?v=9">
+  <link rel="stylesheet" href="../style.css?v=10">
   <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js"></script>
 </head>
 <body>
@@ -135,22 +135,38 @@
   <section id="equipment" class="section">
     <div class="wrap">
       <h2>Equipment</h2>
-      <p class="section-lead">An enclosed build chamber and a hardened steel nozzle make it possible to print more technical materials, not just basic PLA.</p>
+      <p class="section-lead">An enclosed build chamber and three nozzle sizes let me print both fine details and larger parts. The hardened steel nozzles are also suitable for abrasive materials, including fibre-reinforced filaments.</p>
       <div class="equip">
         <figure class="equip-img">
           <img src="../assets/printer-480.webp" srcset="../assets/printer-480.webp 480w, ../assets/printer-960.webp 960w"
             sizes="(max-width: 720px) 70vw, 340px" width="480" height="640" loading="lazy"
             alt="My own Bambu Lab P2S 3D printer with the AMS 2 Pro filament feeder and red add-ons I printed myself">
         </figure>
-        <dl class="specs">
-          <div><dt>3D printer</dt><dd>Bambu Lab P2S</dd></div>
-          <div><dt>Build</dt><dd>Enclosed chamber</dd></div>
-          <div><dt>Build volume</dt><dd>256 × 256 × 256 mm</dd></div>
-          <div><dt>Max nozzle temperature</dt><dd>300 °C</dd></div>
-          <div><dt>Max bed temperature</dt><dd>110 °C</dd></div>
-          <div><dt>Nozzle</dt><dd>Hardened steel</dd></div>
-          <div><dt>Filament feeder</dt><dd>AMS 2 Pro</dd></div>
-        </dl>
+        <div class="equipment-details">
+          <dl class="specs">
+            <div><dt>3D printer</dt><dd>Bambu Lab P2S</dd></div>
+            <div><dt>Build</dt><dd>Enclosed chamber</dd></div>
+            <div><dt>Build volume</dt><dd>256 × 256 × 256 mm</dd></div>
+            <div><dt>Max nozzle temperature</dt><dd>300 °C</dd></div>
+            <div><dt>Max bed temperature</dt><dd>110 °C</dd></div>
+            <div><dt>Filament feeder</dt><dd>AMS 2 Pro</dd></div>
+          </dl>
+          <h3>Nozzle sizes</h3>
+          <dl class="nozzles">
+            <div>
+              <dt>0.2 mm</dt>
+              <dd>Stainless steel<span>Small parts and fine details</span></dd>
+            </div>
+            <div>
+              <dt>0.4 mm</dt>
+              <dd>Hardened steel<span>General-purpose printing</span></dd>
+            </div>
+            <div>
+              <dt>0.6 mm</dt>
+              <dd>Hardened steel<span>Larger parts and fibre-reinforced materials</span></dd>
+            </div>
+          </dl>
+        </div>
       </div>
     </div>
   </section>
