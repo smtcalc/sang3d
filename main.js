@@ -35,11 +35,22 @@
     return ((n >> 16) * 299 + ((n >> 8) & 255) * 587 + (n & 255) * 114) / 1000 > 225;
   }
 
+  const colours = {
+    white: 'valkoinen', black: 'musta', green: 'vihreä', yellow: 'keltainen',
+    purple: 'violetti lila', gray: 'harmaa grey', grey: 'harmaa gray',
+    blue: 'sininen', red: 'punainen', brown: 'ruskea', orange: 'oranssi',
+    apricot: 'aprikoosi', pink: 'vaaleanpunainen pinkki', beige: 'beige',
+    'light grey': 'vaaleanharmaa', 'blue gray': 'siniharmaa',
+    'baby blue': 'vaaleansininen', 'navy blue': 'tummansininen'
+  };
   function render() {
     var q = search.value.trim().toLowerCase();
     var shown = data.filter(function (f) {
       if (active !== t.all && f[0] !== active) return false;
-      return !q || (f[0] + ' ' + f[1] + ' ' + f[2]).toLowerCase().indexOf(q) >= 0;
+      const name = f[1].toLowerCase();
+      const aliases = name.split(' ').map(word => colours[word]).join(' ');
+      const terms = [f[0], name, f[2], aliases, colours[name]].join(' ').toLowerCase();
+      return q.split(/\s+/).every(word => terms.includes(word));
     });
     grid.innerHTML = '';
     shown.forEach(function (f) {
@@ -75,3 +86,47 @@
     mv.removeAttribute('auto-rotate');
   }
 })();
+
+const menu = document.querySelector('.nav');
+const toggle = menu.querySelector('.toggle');
+function showMenu(open) {
+  toggle.setAttribute('aria-expanded', String(open));
+  menu.classList.toggle('open', open);
+}
+toggle.addEventListener('click', () => {
+  showMenu(!menu.classList.contains('open'));
+  if (menu.classList.contains('open')) menu.querySelector('a').focus({preventScroll:true});
+});
+menu.addEventListener('focusout', event => {
+  if (event.relatedTarget && !menu.contains(event.relatedTarget)) showMenu(false);
+});
+document.addEventListener('click', event => {
+  if (!toggle.contains(event.target)) showMenu(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.classList.contains('open')) {
+    showMenu(false);
+    toggle.focus();
+  }
+});
+
+// Browsers restrict fetch() of sibling files on file: pages.
+const viewer = document.querySelector('.model-3d');
+function modelUnavailable() {
+  viewer.style.display = 'none';
+  document.querySelector('.model-hint').textContent = document.documentElement.lang === 'fi'
+    ? '3D-mallia ei voitu ladata. Kokeile päivittää sivu.'
+    : 'The 3D model could not be loaded. Try refreshing the page.';
+}
+viewer.addEventListener('error', modelUnavailable);
+window.addEventListener('DOMContentLoaded', () => {
+  if (!customElements.get('model-viewer')) modelUnavailable();
+});
+if (location.protocol === 'file:') {
+  const preview = document.createElement('script');
+  preview.onerror = modelUnavailable;
+  preview.src = viewer.dataset.src.replace(/\.glb$/, '.preview.js');
+  document.body.appendChild(preview);
+} else {
+  viewer.setAttribute('src', viewer.dataset.src);
+}

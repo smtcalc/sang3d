@@ -17,7 +17,7 @@
   <meta name="theme-color" content="#0f172b">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=9">
   <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js"></script>
 </head>
 <body>
@@ -34,9 +34,10 @@
       <a href="#filamentit">Filamentit</a>
       <a href="#yhteys" class="btn btn-small">Ota yhteyttä</a>
       <span class="lang-switch" role="group" aria-label="Kieli / Language">
-        <a href="./" class="lang-link" lang="fi" hreflang="fi" aria-current="true">FI</a>
-        <a href="en/" class="lang-link" lang="en" hreflang="en">EN</a>
+        <a href="./index.html" class="lang-link" lang="fi" hreflang="fi" aria-current="true">FI</a>
+        <a href="en/index.html" class="lang-link" lang="en" hreflang="en">EN</a>
       </span>
+    <button class="toggle" aria-expanded="false" aria-label="Valikko"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
     </nav>
   </div>
 </header>
@@ -46,54 +47,52 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-text">
-        <p class="eyebrow">3D-mallinnus &amp; 3D-tulostus</p>
-        <h1>Tarvitsetko kappaleen, jota ei saa kaupasta?</h1>
-        <p class="lead">Tulostan omasta tai sinun mallistasi – yksittäisen osan, pienen sarjan tai prototyypin.
-          Taustalla lähes 30 vuoden kokemus valmistavasta elektroniikkateollisuudesta.</p>
+        <p class="eyebrow"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Pietarsaari, Suomi</p>
+        <h1>3D-tulostus ja<br><span>mallinnus</span></h1>
+        <p class="lead">Tulostan varaosia, prototyyppejä ja piensarjoja mallisi mukaan. Jos sinulla ei ole mallia, lähetä luonnos tai valokuva ja osan mitat.</p>
         <div class="hero-cta">
-          <a href="mailto:kimmo@sang3d.com?subject=Tarjouspyynt%C3%B6%20%E2%80%93%203D-tulostus" class="btn">Pyydä tarjous</a>
-          <a href="#palvelut" class="btn btn-ghost">Mitä tulostan?</a>
+          <a href="mailto:kimmo@sang3d.com?subject=Tarjouspyynt%C3%B6%20%E2%80%93%203D-tulostus" class="btn">Pyydä tarjous<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+          <a href="#palvelut" class="btn btn-ghost">Katso palvelut<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 9l7 7 7-7"/></svg></a>
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <img src="assets/logo-mark.png" alt="" width="520" height="652">
+        <svg class="plan" viewBox="0 0 540 500" fill="none" stroke="currentColor">
+          <circle cx="270" cy="250" r="229" stroke-dasharray="5 6"/>
+          <circle cx="270" cy="250" r="215"/>
+          <path d="M0 250h540M270 0v500M24 50h20m-10-10v20M496 450h20m-10-10v20M24 450h20m-10-10v20M496 50h20m-10-10v20"/>
+        </svg>
+        <img src="assets/gear.png" alt="" fetchpriority="high">
       </div>
     </div>
-    <div class="layers" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   </section>
 
   <section id="palvelut" class="section">
     <div class="wrap">
-      <h2>Palvelut</h2>
-      <p class="section-lead">Tulostan Bambu Lab P2S -tulostimella omasta tai sinun mallistasi. Teen tätä sivutyönä päivätyöni ohella, joten pienet ja keskikokoiset tilaukset ovat parhaiten hallussa.</p>
+      <div class="service-heading"><h2>Palvelut</h2> <p class="section-lead">Tarjoan 3D-tulostusta ja kevyttä mallinnusta niin yksityishenkilöille kuin yrityksille. Toteutan yksittäisiä kappaleita, prototyyppejä ja pieniä sarjoja joustavasti tarpeidesi mukaan.</p></div>
       <div class="cards">
         <article class="card">
-          <div class="card-icon orange">1</div>
-          <h3>Yksittäiset kappaleet ja pienet sarjat</h3>
+          <svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"><path d="M2 6.5 12 1l10 5.5V18l-10 5L2 18ZM2 6.5 12 12l10-5.5M12 12v11M7 4l10 5.3v4"/></svg><h3>Osat ja piensarjat</h3>
           <p>Yksi kappale tai muutama kymmenen – sama huolellisuus molemmissa.</p>
         </article>
         <article class="card">
-          <div class="card-icon cyan">2</div>
-          <h3>Prototyypit ja koekappaleet</h3>
+          <svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"><path d="M1 7l11-5 11 5-11 5zM1 12l11 5 11-5M1 17l11 5 11-5"/></svg><h3>Prototyypit</h3>
           <p>Testaa sovitus, muoto ja toiminta ennen kuin tilaat muotin tai koneistuksen.</p>
         </article>
         <article class="card">
-          <div class="card-icon orange">3</div>
-          <h3>Varaosat ja kodin pikkuratkaisut</h3>
+          <svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"><path d="M14 4a6 6 0 0 1 7-1l-4 4 1 3 3 1 2-2a6 6 0 0 1-8 5L7 22a3 3 0 0 1-4-4l8-8a6 6 0 0 1 3-6Z"/></svg><h3>Varaosat</h3>
           <p>Katkennut kiinnike, puuttuva nuppi tai teline juuri omaan tarpeeseen.</p>
         </article>
         <article class="card">
-          <div class="card-icon cyan">4</div>
-          <h3>Väri ja materiaali toiveesi mukaan</h3>
+          <svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"><path d="M2 2h7v17a3.5 3.5 0 0 1-7 0zM9 10l6-6 5 5L9 20M14 15h8v7H6M5.5 19h.1M2 8h7M2 14h7"/></svg><h3>Materiaalit ja värit</h3>
           <p>Kerro käyttökohde, niin valitaan sopiva materiaali ja väri yhdessä.</p>
         </article>
       </div>
 
       <div class="modeling">
         <h3>Ei valmista mallia?</h3>
-        <p>Kevyt mallinnus onnistuu <strong>Solidcraft + Claude</strong> -työkaluilla. Riittää usein, että lähetät
-          mittasuhteet, valokuvan tai luonnoksen – vaikka ruutupaperille piirretyn. Mallinnan kappaleen ja
-          hyväksytän sen sinulla ennen tulostusta.</p>
+        <p>Alkuun riittävät usein valokuva tai käsin piirretty luonnos ja osan tärkeimmät mitat.
+          Mallinnan yksinkertaisia osia tekoälyn ja avoimen lähdekoodin työkalujen avulla.
+          Saat 3D-mallin hyväksyttäväksi ennen tulostusta.</p>
       </div>
     </div>
   </section>
@@ -106,7 +105,7 @@
           läpikotaisin. Siksi ymmärrän, mitä tuotantolinjalla oikeasti tarvitaan: jigit, kiinnittimet, telineet,
           suojat ja pienet apuvälineet, joiden pitää toimia ensimmäisellä kerralla.</p>
         <figure class="model-fig">
-          <model-viewer class="model-3d" src="assets/AOI_alusta.glb" alt="3D-malli piirikortin kiinnitysalustasta AOI-tarkastuslaitteeseen"
+          <model-viewer class="model-3d" data-src="assets/AOI_alusta.glb" alt="3D-malli piirikortin kiinnitysalustasta AOI-tarkastuslaitteeseen"
             camera-controls disable-zoom auto-rotate auto-rotate-delay="0" rotation-per-second="18deg"
             interaction-prompt="none" touch-action="pan-y" camera-orbit="35deg 58deg 85%" field-of-view="28deg"
             shadow-intensity="1" shadow-softness="0.8" exposure="1.1" loading="lazy">
@@ -170,7 +169,7 @@
       <div class="fil-help">
         <p><strong>PLA</strong> on helppo ja tarkka perusmateriaali sisäkäyttöön: koriste-esineet, prototyypit, telineet ja kotelot.
           <strong>PETG</strong> on sitkeämpi ja kestää paremmin lämpöä, kosteutta ja iskuja – parempi valinta käyttöesineisiin ja ulos.
-          Jos et tiedä kumpi sopii, kerro käyttökohde, niin valitaan yhdessä.</p>
+          Jos et tiedä, kumpi sopii, kerro käyttökohde, niin valitaan yhdessä.</p>
       </div>
     </div>
   </section>
@@ -208,7 +207,7 @@
 </footer>
 
 <script src="filaments.js?v=3"></script>
-<script src="main.js?v=5"></script>
+<script src="main.js?v=8"></script>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
