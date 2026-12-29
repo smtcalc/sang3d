@@ -18,7 +18,7 @@
   <meta name="theme-color" content="#0f172b">
   <link rel="icon" type="image/png" href="../assets/favicon.png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="../style.css?v=10">
+  <link rel="stylesheet" href="../style.css?v=11">
   <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js"></script>
 </head>
 <body>
@@ -33,6 +33,7 @@
       <a href="#experience">Experience</a>
       <a href="#equipment">Equipment</a>
       <a href="#filaments">Filaments</a>
+      <a href="#prices">Prices</a>
       <a href="#contact" class="btn btn-small">Contact</a>
       <span class="lang-switch" role="group" aria-label="Kieli / Language">
         <a href="../index.html" class="lang-link" lang="fi" hreflang="fi">FI</a>
@@ -187,6 +188,56 @@
         <p><strong>PLA</strong> is an easy, accurate all-round material for indoor use: decorations, prototypes, holders and enclosures.
           <strong>PETG</strong> is tougher and handles heat, moisture and impacts better – a better choice for everyday items and outdoor use.
           Not sure which one fits? Tell me what the part is for, and we'll choose together.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices" class="section">
+    <div class="wrap">
+      <h2>Prices</h2>
+      <p class="section-lead">The price is made up of a start fee, the print time and the amount of material. You always get a confirmed price before printing.</p>
+      <table class="prices">
+        <caption>Price list</caption>
+        <thead><tr><th scope="col">Pricing basis</th><th scope="col">Base price</th><th scope="col">Customer price, incl. VAT</th></tr></thead>
+        <tbody>
+            <tr><th scope="row">Start fee</th><td>€5.00</td><td>€6.54</td></tr>
+            <tr><th scope="row">Print time</th><td>€3.00/h</td><td>€3.92/h</td></tr>
+            <tr><th scope="row">Material: PLA and PETG</th><td>€0.05/g</td><td>€0.065/g</td></tr>
+            <tr><th scope="row">Material: ASA and ABS</th><td>€0.10/g</td><td>€0.13/g</td></tr>
+            <tr><th scope="row">Material: ESD</th><td>€0.40/g</td><td>€0.52/g</td></tr>
+            <tr><th scope="row">Minimum charge</th><td>€10.00</td><td>€13.50</td></tr>
+        </tbody>
+      </table>
+      <div class="price-notes">
+        <p>The customer price includes FinJob Oy's invoicing service fee (4% of the invoice excluding VAT) and VAT (25.5%). The total is rounded up to the next 50 cents.</p>
+        <p>Modeling, finishing, other materials and delivery are priced in the quote.</p>
+      </div>
+
+      <div class="example">
+        <div class="example-text">
+          <h3>Example: cyclone separator</h3>
+          <p>The cyclone parts were printed from an existing model in a single run. The slicing software gives the print time and the amount of material, supports included.</p>
+          <dl class="price-calc">
+            <div><dt>Start fee</dt><dd>€5.00</dd></div>
+            <div><dt>Print time<span>7 h 51 min × €3.00/h</span></dt><dd>€23.55</dd></div>
+            <div><dt>Material<span>232.73 g × €0.05/g</span></dt><dd>€11.64</dd></div>
+            <div><dt>Invoicing service<span>4% of the invoice excl. VAT</span></dt><dd>€1.67</dd></div>
+            <div><dt>VAT<span>25.5%</span></dt><dd>€10.67</dd></div>
+            <div><dt>Rounding</dt><dd>€0.47</dd></div>
+            <div class="price-total"><dt>Total price</dt><dd>€53.00</dd></div>
+          </dl>
+          <p class="price-vat">For companies: €42.23 + 25.5% VAT.</p>
+          <figure>
+            <img src="../assets/sykloni-viipaloitu-480.webp" srcset="../assets/sykloni-viipaloitu-480.webp 480w, ../assets/sykloni-viipaloitu-960.webp 960w"
+              sizes="(max-width: 860px) 90vw, 360px" width="480" height="400" loading="lazy" alt="The cyclone parts on the build plate in the slicing software">
+            <figcaption>The same parts, sliced.</figcaption>
+          </figure>
+        </div>
+        <figure>
+            <img src="../assets/sykloni-480.webp" srcset="../assets/sykloni-480.webp 480w, ../assets/sykloni-960.webp 960w"
+              sizes="(max-width: 860px) 90vw, 620px" width="480" height="640" loading="lazy" alt="Finished blue 3D-printed cyclone separator: cone, flange and spiral inlet pipe with bolts">
+            <figcaption>The finished part. Bolts are not included in the price.</figcaption>
+          </figure>
       </div>
     </div>
   </section>
