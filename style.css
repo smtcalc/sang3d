@@ -278,11 +278,10 @@ h1 span { color:#ff8129 }
 .prices td:last-child { font-weight: 700; color: var(--navy) }
 .price-notes { color: var(--muted); max-width: 52em; margin-top: 18px; font-size: 1rem }
 .price-notes p { margin: 0 0 8px }
-.example { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.2fr); gap: 48px; align-items: start; margin-top: 52px }
+.example { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 48px; align-items: start; margin-top: 52px }
 .example figure { margin: 0 }
 .example figure img { width: 100%; border-radius: var(--radius) }
 .example figcaption { color: var(--muted); font-size: .92rem; margin-top: 8px }
-.example-text figure { margin-top: 28px; max-width: 360px }
 .price-calc { margin: 22px 0 0; font-variant-numeric: tabular-nums }
 .price-calc div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 10px 0; border-bottom: 1px solid #e1e5ed }
 .price-calc dt span { display: block; color: var(--muted); font-size: .92rem }
@@ -290,5 +289,5 @@ h1 span { color:#ff8129 }
 .price-calc .price-total { border-bottom: 0; border-top: 2px solid var(--navy); color: var(--navy); font-size: 1.35rem; font-weight: 700 }
 .price-total dd { font-weight: 750 }
 .price-vat { color: var(--muted); margin: 0 }
-@media (max-width: 860px) { .example { grid-template-columns: minmax(0,1fr); gap: 28px; margin-top: 40px } .example-text figure { max-width: none } }
+@media (max-width: 860px) { .example { grid-template-columns: minmax(0,1fr); gap: 28px; margin-top: 40px } }
 @media (max-width: 480px) { .prices { font-size: .95rem } .prices th, .prices td { padding-left: 12px } }
