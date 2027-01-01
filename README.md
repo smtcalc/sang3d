@@ -9,6 +9,9 @@ Kevyt staattinen verkkosivu (HTML + CSS, ei build-vaihetta).
 - `main.js` – filamenttilistan haku ja suodatus (tekstit FI/EN)
 - `style.css` – tyylit, brändivärit: navy `#12192c`, oranssi `#f7741a`, syaani `#08b2d6`
 - `assets/` – logot ja favicon
+- `sitemap.xml`, `robots.txt` – hakukoneille; lisää uusi kieliversio sivukarttaan ja sivujen `hreflang`-linkkeihin
+- Yritystiedot hakukoneille (JSON-LD) ovat kummankin sivun `<head>`-osassa: päivitä ne, jos palvelut tai yhteystiedot muuttuvat
+- `assets/og-fi.jpg`, `assets/og-en.jpg` – jakokuvat (1200 × 630)
 - `CNAME` – GitHub Pages -domain (www.sang3d.com)
 
 Esikatselu: avaa `index.html` selaimessa.
