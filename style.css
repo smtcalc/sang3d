@@ -96,6 +96,12 @@ h3 { font-size: 1.15rem; }
 .contact { text-align: center; }
 .contact-inner p { color: var(--muted); font-size: 1.1rem; margin-bottom: 28px; }
 
+.person { margin: 0 0 24px; }
+.person img { width: 208px; height: 208px; margin: 0 auto 16px; border-radius: 50%; }
+.contact-inner .person p { margin: 0; font-size: 1rem; }
+.person strong, .person span { display: block; }
+.person strong { color: var(--navy); font-size: 1.28rem; }
+
 /* Footer */
 .site-footer { background: var(--navy); color: #aab2c8; padding: 48px 0; font-size: .95rem; }
 .footer-inner { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; }
